@@ -1,0 +1,124 @@
+
+#prv_card {
+    position: relative;
+    width: 23vw;
+    height: calc(25vw * 16 / 9);
+    border: 7px solid #444444;
+    border-radius: 50px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    color: #fff;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+@media screen and (max-width: 1500px) {
+    #prv_card {
+        width: 400px;
+        height: 750px;
+    }
+}
+
+.mobile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.icn {
+    width: 30px;
+    height: 30px;
+    background-color: #fff;
+    margin: 0 5px;
+}
+
+.icn-group {
+    display: flex;
+    align-items: center; /* Align icons vertically in the group */
+}
+
+.chat-bubble {
+    background-color: rgba(247, 250, 255, 0.89);
+    color: #333;
+    padding: 10px;
+    border-radius: 15px;
+    margin: 10px 0;
+    max-width: 90%;
+}
+
+.chat-bubble2 {
+    background-color: rgba(0, 0, 0, 0);
+    color: #333;
+    padding: 10px;
+    border-radius: 15px;
+    margin: 10px 0;
+    max-width: 90%;
+}
+
+.chat-bubble p {
+    margin: 0;
+}
+
+#div_prv_addbtns .form-control {
+    color: dodgerblue;
+    font-weight: bold;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    text-align: center;
+    line-height: 2.5;
+    font-size: 16px;
+
+}
+
+#pre_msg,
+#pre_footer {
+    background-color: transparent;
+    border: none;
+    resize: none;
+    color: #343434;
+    font-size: 16px;
+}
+
+/* Style the chat container with a custom scrollbar */
+.chat-container {
+    max-height: 700px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #bebebe #FFFFFF;
+}
+
+/* Handle for the scrollbar */
+.chat-container::-webkit-scrollbar {
+    width: 8px;
+}
+
+/* Track of the scrollbar */
+.chat-container::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Handle of the scrollbar (the draggable part) */
+.chat-container::-webkit-scrollbar-thumb {
+    background: #949494;
+    border-radius: 4px;
+}
+
+/* Handle on hover */
+.chat-container::-webkit-scrollbar-thumb:hover {
+    background: #bdbdbd;
+}
+
+#div_prv_atts {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.attachment-badge,
+video,
+.attachment-preview {
+    display: block;
+    margin: 0 auto;
+}
